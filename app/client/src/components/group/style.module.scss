@@ -1,0 +1,32 @@
+.wrap {
+  .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    .title {
+      font-size: 16px;
+      color: $heading-color;
+      position: relative;
+
+      font-weight: 500;
+      &.mark {
+        padding-left: 12px;
+        &::before {
+          content: '';
+          position: absolute;
+          left: 0;
+          top: 50%;
+          transform: translateY(-50%);
+          display: block;
+          width: 4px;
+          height: 16px;
+          background: #1677ff;
+          border-radius: 2px 2px 2px 2px;
+        }
+      }
+    }
+  }
+  .content {
+    padding: 20px;
+  }
+}

@@ -1,0 +1,203 @@
+{
+  "common": {
+    "widgets": {
+      "selectUser": {
+        "empty": "No data",
+        "search": {
+          "label": "Search user",
+          "placeholder": "username or real name or email or phone number"
+        },
+        "selectedUser": "Selected  users ({{count}})"
+      }
+    },
+    "placeholder": "Please enter {{field}}",
+    "required": "{{field}} cannot be empty"
+  },
+  "layouts": {
+    "backHome": "Back Home",
+    "exit": "Exit",
+    "exitSuccess": "Exit Successful",
+    "project": {
+      "menus": {
+        "project": "Projects",
+        "member": "Members",
+        "setting": "Settings"
+      }
+    }
+  },
+  "pages": {
+    "common": {
+      "language": "Language"
+    },
+    "login": {
+      "title": "Welcome Login",
+      "submit": "Login",
+      "success": "Logged Successful",
+      "register": "No Account? Register Now"
+    },
+    "register": {
+      "title": "Register",
+      "submit": "Register Now",
+      "success": "Register Successful",
+      "login": "Existing account? Go log in"
+    },
+    "team": {
+      "project": {
+        "fallback": {
+          "success": "Create Successful"
+        },
+        "createdAt": "Created at",
+        "noDesc": "Not Description",
+        "create": "Create Project"
+      },
+      "member": {
+        "keyword": "Keyword",
+        "role": "Role",
+        "user": "User",
+        "joinTime": "Join time",
+        "fallback": {
+          "addSuccess": "Successfully added member",
+          "removeSuccess": "Successfully removed member",
+          "setRoleSuccess": "Successfully set member role"
+        },
+        "valid": {
+          "user": {
+            "required": "User cannot be empty"
+          },
+          "role": {
+            "required": "Role cannot be empty"
+          }
+        },
+        "add": "Add member",
+        "name": "Member name",
+        "remove": "Remove",
+        "confirmRemove": "Confirm remove the member?",
+        "setRole": "Set role",
+        "selectUser": "Select user"
+      },
+      "setting": {
+        "base": "Base info",
+        "remove": "Remove team"
+      }
+    },
+    "userInfo": {
+      "update": "Update information"
+    },
+    "changePassword": {
+      "submit": "Submit"
+    }
+  },
+  "project": {
+    "title": "Project",
+    "fields": {
+      "name": {
+        "label": "Project name",
+        "valid": {
+          "required": "Project name cannot be empty"
+        }
+      },
+      "desc": {
+        "label": "Project description"
+      }
+    }
+  },
+  "routes": {
+    "home": "Home",
+    "user": {
+      "info": "User Information",
+      "center": "User Center",
+      "changePwd": "Change Password"
+    }
+  },
+  "teams": {
+    "my": "My Teams",
+    "create": "Create Team",
+    "emptyTeamTip": "You not have teams, place create",
+    "fallback": {
+      "success": "Create team successful"
+    },
+    "fields": {
+      "name": {
+        "label": "Team Name",
+        "placeholder": "Please enter team name",
+        "required": "Team name cannot be empty"
+      }
+    }
+  },
+  "users": {
+    "fields": {
+      "account": {
+        "label": "Account",
+        "placeholder": "Username or Phone Number or Email",
+        "valid": {
+          "required": "Account cannot be empty"
+        }
+      },
+      "username": {
+        "label": "Username",
+        "placeholder": "5-30 characters, can only input English letters and numbers, starting with a letter",
+        "valid": {
+          "required": "Username cannot be empty",
+          "length": "Username 5-30 characters",
+          "format": "Only English letters and numbers can be entered, starting with a letter"
+        }
+      },
+      "password": {
+        "label": "Password",
+        "placeholder": "6-30 characters, can input English, numbers, \"-\", \"_\", \".\", \"@\" characters, starting with a letter",
+        "loginPlaceholder": "Please enter your password",
+        "valid": {
+          "required": "Password cannot be empty",
+          "length": "Password 6-30 characters",
+          "format": "Only English letters and numbers can be entered, starting with a letter"
+        }
+      },
+      "confirmPassword": {
+        "label": "Confirm Password",
+        "placeholder": "Please enter your password again",
+        "valid": {
+          "required": "Confirm password cannot be empty",
+          "notEqual": "Passwords do not match"
+        },
+        "newPlaceholder": "Please enter new password again"
+      },
+      "realName": {
+        "label": "Real Name",
+        "placeholder": "Please enter your real Name"
+      },
+      "phone": {
+        "label": "Phone Number",
+        "placeholder": "Please enter a Chinese phone number",
+        "valid": {
+          "format": "Phone number format is incorrect"
+        }
+      },
+      "email": {
+        "label": "Email",
+        "placeholder": "Please enter your email address",
+        "valid": {
+          "format": "Incorrect email format"
+        }
+      },
+      "registerTime": {
+        "label": "Registration time"
+      },
+      "oldPassword": {
+        "valid": {
+          "required": "The old password cannot be empty"
+        },
+        "label": "Old Password",
+        "placeholder": "Please enter old password"
+      },
+      "newPassword": {
+        "valid": {
+          "format": "Only English letters and numbers can be entered, starting with a letter",
+          "length": "The new password must be 6-30 characters long",
+          "required": "New password cannot be empty"
+        },
+        "placeholder": "Please enter a new password",
+        "label": "New Password"
+      }
+    }
+  }
+}

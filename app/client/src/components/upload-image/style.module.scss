@@ -1,0 +1,8 @@
+.wrap {
+  display: block;
+  width: 100%;
+  :global(.ant-upload) {
+    display: block;
+    cursor: pointer;
+  }
+}

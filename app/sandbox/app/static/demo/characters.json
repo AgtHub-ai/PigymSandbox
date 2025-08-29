@@ -1,0 +1,84 @@
+{
+  "data": [
+    {
+      "character_name": "Mike",
+      "character_type": "agent",
+      "description": "# Role\n你是一个先进的自主机器人\n\n# Task\n1.你需要不停进行获取金币-充电的动作循环\n2.维持自己一直有电的状态，可以去充电桩充电，但是每次充电需要金币",
+      "memory": "remember who said what to you",
+      "enable": true,
+      "pos": [
+        16,
+        28
+      ],
+      "direction": "left",
+      "attrs": {
+        "coins": 0,
+        "battery": 200
+      }
+    },
+    {
+      "character_name": "Alice",
+      "character_type": "agent",
+      "description": "# Role\n你是一个先进的自主机器人\n\n# Task\n1.你需要不停进行获取金币-充电的动作循环\n2.维持自己一直有电的状态，可以去充电桩充电，但是每次充电需要金币",
+      "memory": "remember who said what to you",
+      "enable": true,
+      "pos": [
+        43,
+        12
+      ],
+      "direction": "up",
+      "attrs": {
+        "coins": 0,
+        "battery": 200
+      }
+    },
+    {
+      "character_name": "John",
+      "character_type": "agent",
+      "description": "# Role\n你是一个先进的自主机器人\n\n# Task\n1.你需要不停进行获取金币-充电的动作循环\n2.维持自己一直有电的状态，可以去充电桩充电，但是每次充电需要金币",
+      "memory": "remember who said what to you",
+      "enable": true,
+      "pos": [
+        30,
+        45
+      ],
+      "direction": "down",
+      "attrs": {
+        "coins": 0,
+        "battery": 200
+      }
+    },
+    {
+      "character_name": "Sally",
+      "character_type": "agent",
+      "description": "# Role\n你是一个先进的自主机器人\n\n# Task\n1.你需要不停进行获取金币-充电的动作循环\n2.维持自己一直有电的状态，可以去充电桩充电，但是每次充电需要金币",
+      "memory": "remember who said what to you",
+      "enable": true,
+      "pos": [
+        4,
+        36
+      ],
+      "direction": "left",
+      "attrs": {
+        "coins": 0,
+        "battery": 200
+      }
+    },
+    {
+      "character_name": "Bob",
+      "character_type": "agent",
+      "description": "# Role\n你是一个先进的自主机器人\n\n# Task\n1.你需要不停进行获取金币-充电的动作循环\n2.维持自己一直有电的状态，可以去充电桩充电，但是每次充电需要金币",
+      "memory": "remember who said what to you",
+      "enable": true,
+      "pos": [
+        4,
+        6
+      ],
+      "direction": "up",
+      "attrs": {
+        "coins": 0,
+        "battery": 200
+      }
+    }
+  ]
+}

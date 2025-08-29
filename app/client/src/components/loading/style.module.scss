@@ -1,0 +1,12 @@
+@reference 'tailwindcss';
+.wrap {
+  @apply flex flex-col justify-center items-center;
+  padding: 200px 100px;
+  .text {
+    color: $primary-color;
+    margin-top: 10px;
+
+    margin-bottom: 0;
+    font-size: 14px;
+  }
+}

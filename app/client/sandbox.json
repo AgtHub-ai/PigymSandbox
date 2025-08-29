@@ -1,0 +1,493 @@
+{
+  "assets": {
+    "url": "http://localhost:12345/",
+    "config": {
+      "key": "map",
+      "collisionLayer": "Collisions",
+      "tileWidth": 32,
+      "tilesetNameMap": {
+        "blocks": "blocks_1",
+        "Room_Builder_32x32": "walls"
+      },
+      "depths": {
+        "Foreground L1": 2,
+        "Foreground L2": 2
+      }
+    },
+    "materials": {
+      "map": {
+        "path": "village/tilemap",
+        "files": [
+          {
+            "type": "image",
+            "key": "blocks_1",
+            "url": "blocks_1.png"
+          },
+          {
+            "type": "image",
+            "key": "walls",
+            "url": "Room_Builder_32x32.png"
+          },
+          {
+            "type": "image",
+            "key": "interiors_pt1",
+            "url": "interiors_pt1.png"
+          },
+          {
+            "type": "image",
+            "key": "interiors_pt2",
+            "url": "interiors_pt2.png"
+          },
+          {
+            "type": "image",
+            "key": "interiors_pt3",
+            "url": "interiors_pt3.png"
+          },
+          {
+            "type": "image",
+            "key": "interiors_pt4",
+            "url": "interiors_pt4.png"
+          },
+          {
+            "type": "image",
+            "key": "interiors_pt5",
+            "url": "interiors_pt5.png"
+          },
+          {
+            "type": "image",
+            "key": "CuteRPG_Field_B",
+            "url": "CuteRPG_Field_B.png"
+          },
+          {
+            "type": "image",
+            "key": "CuteRPG_Field_C",
+            "url": "CuteRPG_Field_C.png"
+          },
+          {
+            "type": "image",
+            "key": "CuteRPG_Harbor_C",
+            "url": "CuteRPG_Harbor_C.png"
+          },
+          {
+            "type": "image",
+            "key": "CuteRPG_Village_B",
+            "url": "CuteRPG_Village_B.png"
+          },
+          {
+            "type": "image",
+            "key": "CuteRPG_Forest_B",
+            "url": "CuteRPG_Forest_B.png"
+          },
+          {
+            "type": "image",
+            "key": "CuteRPG_Desert_C",
+            "url": "CuteRPG_Desert_C.png"
+          },
+          {
+            "type": "image",
+            "key": "CuteRPG_Mountains_B",
+            "url": "CuteRPG_Mountains_B.png"
+          },
+          {
+            "type": "image",
+            "key": "CuteRPG_Desert_B",
+            "url": "CuteRPG_Desert_B.png"
+          },
+          {
+            "type": "image",
+            "key": "CuteRPG_Forest_C",
+            "url": "CuteRPG_Forest_C.png"
+          },
+          {
+            "type": "tilemapTiledJSON",
+            "key": "map",
+            "url": "tilemap.json"
+          }
+        ]
+      },
+      "player": {
+        "path": "village/agents",
+        "files": [
+          {
+            "type": "atlas",
+            "key": "player",
+            "textureURL": "伊莎贝拉/texture.png",
+            "atlasURL": "sprite.json"
+          }
+        ]
+      },
+      "agents": {
+        "path": "village/agents",
+        "files": [
+          {
+            "type": "atlas",
+            "key": "埃迪",
+            "textureURL": "埃迪/texture.png",
+            "atlasURL": "sprite.json"
+          },
+          {
+            "type": "atlas",
+            "key": "简",
+            "textureURL": "简/texture.png",
+            "atlasURL": "sprite.json"
+          },
+          {
+            "type": "atlas",
+            "key": "克劳斯",
+            "textureURL": "克劳斯/texture.png",
+            "atlasURL": "sprite.json"
+          },
+          {
+            "type": "atlas",
+            "key": "玛丽亚",
+            "textureURL": "玛丽亚/texture.png",
+            "atlasURL": "sprite.json"
+          },
+          {
+            "type": "atlas",
+            "key": "瑞恩",
+            "textureURL": "瑞恩/texture.png",
+            "atlasURL": "sprite.json"
+          },
+          {
+            "type": "atlas",
+            "key": "塔玛拉",
+            "textureURL": "塔玛拉/texture.png",
+            "atlasURL": "sprite.json"
+          },
+          {
+            "type": "atlas",
+            "key": "亚当",
+            "textureURL": "亚当/texture.png",
+            "atlasURL": "sprite.json"
+          },
+          {
+            "type": "atlas",
+            "key": "约翰",
+            "textureURL": "约翰/texture.png",
+            "atlasURL": "sprite.json"
+          },
+          {
+            "type": "atlas",
+            "key": "阿比盖尔",
+            "textureURL": "阿比盖尔/texture.png",
+            "atlasURL": "sprite.json"
+          },
+          {
+            "type": "atlas",
+            "key": "弗朗西斯科",
+            "textureURL": "弗朗西斯科/texture.png",
+            "atlasURL": "sprite.json"
+          },
+          {
+            "type": "atlas",
+            "key": "卡洛斯",
+            "textureURL": "卡洛斯/texture.png",
+            "atlasURL": "sprite.json"
+          },
+          {
+            "type": "atlas",
+            "key": "拉吉夫",
+            "textureURL": "拉吉夫/texture.png",
+            "atlasURL": "sprite.json"
+          },
+          {
+            "type": "atlas",
+            "key": "梅",
+            "textureURL": "梅/texture.png",
+            "atlasURL": "sprite.json"
+          },
+          {
+            "type": "atlas",
+            "key": "山本百合子",
+            "textureURL": "山本百合子/texture.png",
+            "atlasURL": "sprite.json"
+          },
+          {
+            "type": "atlas",
+            "key": "汤姆",
+            "textureURL": "汤姆/texture.png",
+            "atlasURL": "sprite.json"
+          },
+          {
+            "type": "atlas",
+            "key": "亚瑟",
+            "textureURL": "亚瑟/texture.png",
+            "atlasURL": "sprite.json"
+          },
+          {
+            "type": "atlas",
+            "key": "詹妮弗",
+            "textureURL": "詹妮弗/texture.png",
+            "atlasURL": "sprite.json"
+          },
+          {
+            "type": "atlas",
+            "key": "阿伊莎",
+            "textureURL": "阿伊莎/texture.png",
+            "atlasURL": "sprite.json"
+          },
+          {
+            "type": "atlas",
+            "key": "海莉",
+            "textureURL": "海莉/texture.png",
+            "atlasURL": "sprite.json"
+          },
+          {
+            "type": "atlas",
+            "key": "卡门",
+            "textureURL": "卡门/texture.png",
+            "atlasURL": "sprite.json"
+          },
+          {
+            "type": "atlas",
+            "key": "拉托亚",
+            "textureURL": "拉托亚/texture.png",
+            "atlasURL": "sprite.json"
+          },
+          {
+            "type": "atlas",
+            "key": "乔治",
+            "textureURL": "乔治/texture.png",
+            "atlasURL": "sprite.json"
+          },
+          {
+            "type": "atlas",
+            "key": "山姆",
+            "textureURL": "山姆/texture.png",
+            "atlasURL": "sprite.json"
+          },
+          {
+            "type": "atlas",
+            "key": "沃尔夫冈",
+            "textureURL": "沃尔夫冈/texture.png",
+            "atlasURL": "sprite.json"
+          },
+          {
+            "type": "atlas",
+            "key": "伊莎贝拉",
+            "textureURL": "伊莎贝拉/texture.png",
+            "atlasURL": "sprite.json"
+          }
+        ]
+      }
+    }
+  },
+  "state": {
+    "world": {},
+    "characters": {
+      "players": {
+        "伊莎贝拉": {
+          "id": "",
+          "name": "伊莎贝拉",
+          "position": [
+            72,
+            14
+          ]
+        }
+      },
+      "agents": {
+        "乔治": {
+          "id": "乔治",
+          "name": "乔治",
+          "position": [
+            86,
+            18
+          ]
+        },
+        "亚当": {
+          "id": "亚当",
+          "name": "亚当",
+          "position": [
+            20,
+            65
+          ]
+        },
+        "亚瑟": {
+          "id": "亚瑟",
+          "name": "亚瑟",
+          "position": [
+            53,
+            14
+          ]
+        },
+        "伊莎贝拉": {
+          "id": "伊莎贝拉",
+          "name": "伊莎贝拉",
+          "position": [
+            72,
+            14
+          ]
+        },
+        "克劳斯": {
+          "id": "克劳斯",
+          "name": "克劳斯",
+          "position": [
+            126,
+            46
+          ]
+        },
+        "卡洛斯": {
+          "id": "卡洛斯",
+          "name": "卡洛斯",
+          "position": [
+            94,
+            18
+          ]
+        },
+        "卡门": {
+          "id": "卡门",
+          "name": "卡门",
+          "position": [
+            57,
+            74
+          ]
+        },
+        "埃迪": {
+          "id": "埃迪",
+          "name": "埃迪",
+          "position": [
+            93,
+            74
+          ]
+        },
+        "塔玛拉": {
+          "id": "塔玛拉",
+          "name": "塔玛拉",
+          "position": [
+            54,
+            74
+          ]
+        },
+        "山姆": {
+          "id": "山姆",
+          "name": "山姆",
+          "position": [
+            36,
+            65
+          ]
+        },
+        "山本百合子": {
+          "id": "山本百合子",
+          "name": "山本百合子",
+          "position": [
+            28,
+            65
+          ]
+        },
+        "弗朗西斯科": {
+          "id": "弗朗西斯科",
+          "name": "弗朗西斯科",
+          "position": [
+            16,
+            32
+          ]
+        },
+        "拉吉夫": {
+          "id": "拉吉夫",
+          "name": "拉吉夫",
+          "position": [
+            26,
+            18
+          ]
+        },
+        "拉托亚": {
+          "id": "拉托亚",
+          "name": "拉托亚",
+          "position": [
+            16,
+            18
+          ]
+        },
+        "梅": {
+          "id": "梅",
+          "name": "梅",
+          "position": [
+            90,
+            74
+          ]
+        },
+        "汤姆": {
+          "id": "汤姆",
+          "name": "汤姆",
+          "position": [
+            73,
+            74
+          ]
+        },
+        "沃尔夫冈": {
+          "id": "沃尔夫冈",
+          "name": "沃尔夫冈",
+          "position": [
+            107,
+            62
+          ]
+        },
+        "海莉": {
+          "id": "海莉",
+          "name": "海莉",
+          "position": [
+            26,
+            32
+          ]
+        },
+        "玛丽亚": {
+          "id": "玛丽亚",
+          "name": "玛丽亚",
+          "position": [
+            123,
+            57
+          ]
+        },
+        "瑞恩": {
+          "id": "瑞恩",
+          "name": "瑞恩",
+          "position": [
+            65,
+            19
+          ]
+        },
+        "简": {
+          "id": "简",
+          "name": "简",
+          "position": [
+            72,
+            74
+          ]
+        },
+        "约翰": {
+          "id": "约翰",
+          "name": "约翰",
+          "position": [
+            91,
+            74
+          ]
+        },
+        "詹妮弗": {
+          "id": "詹妮弗",
+          "name": "詹妮弗",
+          "position": [
+            37,
+            65
+          ]
+        },
+        "阿伊莎": {
+          "id": "阿伊莎",
+          "name": "阿伊莎",
+          "position": [
+            118,
+            61
+          ]
+        },
+        "阿比盖尔": {
+          "id": "阿比盖尔",
+          "name": "阿比盖尔",
+          "position": [
+            36,
+            18
+          ]
+        }
+      }
+    }
+  }
+}

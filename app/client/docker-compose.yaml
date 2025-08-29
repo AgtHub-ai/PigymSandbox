@@ -1,0 +1,13 @@
+services:
+  app:
+    container_name: sandbox-client
+    restart: always
+    build:
+      context: .
+      dockerfile: ./deploy/Dockerfile.open
+    ports:
+      - '5003:80'
+    command: |
+      VITE_API_SERVER=http://pigym.txk8s.sf
+      VITE_SOCKET_URL=ws://pigym.txk8s.sf
+      VITE_APP_ENV=qa

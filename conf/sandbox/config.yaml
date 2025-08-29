@@ -1,0 +1,88 @@
+env: local
+
+app:
+  name: lightai-PiGym-sandbox
+
+server:
+  port: 8005
+  profiler:
+    enable: false
+    folder: ./profiler
+    url: /profiler
+    keep_last: 10
+  openapi:
+    enable: true
+    openapi_url: /openapi.json
+    docs_url: /docs
+    redoc_url: /redoc
+  health_router: /health
+  allow_origins: true
+
+log:
+  level: DEBUG
+  timezone: Asia/Shanghai
+  is_json_format: false
+  colorize: true
+  log_file: logs/app.log  # 未实现
+  include:
+    - uvicorn.access
+    - fastapi
+    - httpx
+
+mysql:
+  auto_create: true
+  sync_url:  mysql+mysqldb://root:mysql_pwd@mysql:3306/pigym
+  async_url: mysql+aiomysql://root:mysql_pwd@mysql:3306/pigym
+  pool_size: 50
+  max_overflow: 100
+
+obs:
+  provider: minio
+  minio:
+    host: http://minio:9000/
+    ak: minioadmin
+    sk: minioadmin
+    bucket:
+      public: test
+
+kafka:
+  enable: true
+  bootstrap_servers: kafka:9092
+  producer:
+    enable: true
+    acks: 1
+    linger_ms: 50
+  consumer:
+    enable: true
+    default_group: pigym
+    auto_offset_reset: latest
+    max_poll_records: 5
+    session_timeout_ms: 10000
+    heartbeat_interval_ms: 3000
+    timeout_ms: 200
+  topic:
+    state_record:
+      enable: true
+      topic_name: state_record
+      count: 1
+    report_gen:
+      enable: true
+      topic_name: report_gen
+      count: 1
+
+redis:
+  global_prefix: pigym
+  host: redis
+  port: 6379
+  db: 2
+  password: redis_pwd
+  pool_max_size: 10
+
+mongodb:
+  enable: true
+  url: mongodb://root:pwd@mongodb:27017/?authSource=admin
+
+#llm:
+#  base_url: ...
+#  api_key: ...
+#  model_name: gpt-4o // LLM used in the project must support both Visual Multimodality and ToolCall

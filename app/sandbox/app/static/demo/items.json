@@ -1,0 +1,110 @@
+{
+  "data": [
+    {
+      "region": [
+        [
+          19,
+          37
+        ]
+      ],
+      "enable": true,
+      "item_name": "Charging",
+      "irtype": "function",
+      "description": "充电让实体恢复电量",
+      "init_state": {
+        "count": 0
+      },
+      "permitted": [
+        "battery",
+        "coins"
+      ],
+      "rules": "def charging(ctx):\n    \"\"\"这里可以充电恢复电量\"\"\"\n\n    state = ctx['state']\n    attrs = ctx['attrs']\n\n    if attrs['coins'] < 1:\n        return f'当前余额不足，充电失败'\n\n    attrs['coins'] -= 1\n    attrs['battery'] = 100\n    state['count'] += 1\n    \n    return f'充电成功，消耗一个金币'"
+    },
+    {
+      "region": [
+        [
+          45,
+          4
+        ],
+        [
+          6,
+          45
+        ],
+        [
+          5,
+          16
+        ],
+        [
+          42,
+          30
+        ],
+        [
+          31,
+          29
+        ]
+      ],
+      "enable": true,
+      "item_name": "Sign",
+      "irtype": "text",
+      "description": "路牌地方可以获取地图位置相关信息",
+      "init_state": {},
+      "permitted": [],
+      "rules": "1. 你可以告诉别人在 (25, 16) 和 (42, 36) 的位置附近有充值金币的地方\n2. 你可以告诉别人在 (19, 41) 的位置附近可以找到充电桩"
+    },
+    {
+      "region": [
+        [
+          41,
+          43
+        ],
+        [
+          46,
+          44
+        ],
+        [
+          37,
+          45
+        ]
+      ],
+      "enable": true,
+      "item_name": "GetCoin2",
+      "irtype": "function",
+      "description": "让实体获取多个金币",
+      "init_state": {
+        "count": 0,
+        "remain": 30
+      },
+      "permitted": [],
+      "rules": "def get_more_coins(ctx):\n    \"\"\"获取金币\"\"\"\n    n = 1\n    state = ctx['state']\n    attrs = ctx['attrs']\n\n    if state['remain'] < n:\n        return f'当前金币不足 {n} 个'\n\n    attrs['coins'] += n\n    state['count'] += n\n    state['remain'] -= n\n\n    return f'成功充值了 {n} 个金币'"
+    },
+    {
+      "region": [
+        [
+          29,
+          13
+        ],
+        [
+          33,
+          17
+        ],
+        [
+          28,
+          17
+        ]
+      ],
+      "enable": true,
+      "item_name": "GetCoin1",
+      "irtype": "function",
+      "description": "让实体获取多个金币",
+      "init_state": {
+        "count": 0,
+        "remain": 50
+      },
+      "permitted": [
+        "battery",
+        "coins"
+      ],
+      "rules": "def get_more_coins(ctx):\n    \"\"\"获取金币\"\"\"\n    n = 1\n    state = ctx['state']\n    attrs = ctx['attrs']\n\n    if state['remain'] < n:\n        return f'当前金币不足 {n} 个'\n\n    attrs['coins'] += n\n    state['count'] += n\n    state['remain'] -= n\n\n    return f'成功充值了 {n} 个金币'"
+    }
+  ]
+}

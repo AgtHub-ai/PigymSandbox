@@ -1,0 +1,34 @@
+@use 'sass:color';
+
+$colorMap: (
+  default: $text-color,
+  primary: $primary-color,
+  danger: $error-color,
+  info: $link-color,
+  'white': #fff,
+);
+.wrap {
+  display: inline-flex;
+  cursor: pointer;
+  align-items: center;
+  gap: 4px;
+  @each $key, $color in $colorMap {
+    &.#{$key} {
+      color: $color;
+      &.is-disabled {
+        color: $disabled-color;
+        cursor: not-allowed;
+      }
+      &:not(.is-disabled):hover {
+        color: color.adjust($color: $color, $lightness: 10%);
+      }
+      &:not(.is-disabled):active {
+        color: color.adjust($color: $color, $lightness: 10%);
+      }
+    }
+  }
+
+  .loading {
+    margin-right: 5px;
+  }
+}

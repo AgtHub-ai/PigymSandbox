@@ -1,0 +1,151 @@
+version: "3"
+services:
+  mysql:
+    image: mysql:8.0.28
+    container_name: pigym-mysql
+    platform: linux/amd64
+    networks:
+      - local-im
+    ports:
+      - "3306:3306"
+    environment:
+      MYSQL_ROOT_PASSWORD: mysql_pwd
+      MYSQL_DATABASE: pigym
+
+  mongodb:
+    image: bitnami/mongodb:4.4
+    container_name: pigym-mongodb
+    platform: linux/amd64
+    networks:
+      - local-im
+    ports:
+      - "27017:27017"
+    environment:
+      MONGODB_ROOT_USERNAME: root
+      MONGODB_ROOT_PASSWORD: pwd
+
+  redis:
+    image: redis:6.2
+    container_name: pigym-redis
+    networks:
+      - local-im
+    ports:
+      - "6379:6379"
+    command: redis-server --requirepass redis_pwd --appendonly yes
+    platform: linux/amd64
+
+  kafka:
+    image: confluentinc/cp-kafka:7.4.8
+    container_name: pigym-kafka
+    platform: linux/amd64
+    networks:
+      - local-im
+    depends_on:
+      - zookeeper
+    ports:
+      - "29092:29092"
+    environment:
+      KAFKA_BROKER_ID: 1
+      KAFKA_ZOOKEEPER_CONNECT: 'zookeeper:2181'
+      KAFKA_ADVERTISED_LISTENERS: LISTENER_DOCKER_INTERNAL://kafka:9092,LISTENER_DOCKER_EXTERNAL://${DOCKER_HOST_IP:-127.0.0.1}:29092
+      KAFKA_LISTENER_SECURITY_PROTOCOL_MAP: LISTENER_DOCKER_INTERNAL:PLAINTEXT,LISTENER_DOCKER_EXTERNAL:PLAINTEXT
+      KAFKA_INTER_BROKER_LISTENER_NAME: LISTENER_DOCKER_INTERNAL
+      KAFKA_OFFSETS_TOPIC_REPLICATION_FACTOR: 1
+    restart: on-failure
+
+  zookeeper:
+    image: confluentinc/cp-zookeeper:7.4.8
+    container_name: pigym-zookeeper
+    platform: linux/amd64
+    networks:
+      - local-im
+    ports:
+      - "22181:2181"
+    environment:
+      ZOOKEEPER_CLIENT_PORT: 2181
+      ZOOKEEPER_TICK_TIME: 2000
+
+  minio:
+    image: minio/minio:latest
+    container_name: pigym-minio
+    platform: linux/amd64
+    networks:
+      - local-im
+    environment:
+      - MINIO_ROOT_USER=minioadmin
+      - MINIO_ROOT_PASSWORD=minioadmin
+    ports:
+      - "9001:9001"
+      - "9000:9000"
+    restart: always
+    command:
+      - server
+      - /data
+      - --console-address
+      - ":9001"
+
+  init:
+    build:
+      context: ./app/init
+      dockerfile: ./Dockerfile
+    image: pygim-init:0.0.1
+    platform: linux/amd64
+    container_name: pigym-init
+    volumes:
+      - ./conf/init/init.sh:/init.sh
+    networks:
+      - local-im
+    entrypoint: sh
+    command: /init.sh
+    environment:
+      MINIO_ENDPOINT: http://minio:9000
+      MINIO_ACCESS_KEY: minioadmin
+      MINIO_SECRET_KEY: minioadmin
+      MINIO_BUCKET: test
+      BACKEND_ENDPOINT: http://backend:8000
+
+  backend:
+    build:
+      context: ./app/sandbox
+      dockerfile: ./Dockerfile
+    image: pygim-backend:0.3.1
+    container_name: pygim-backend
+    networks:
+      - local-im
+    platform: linux/amd64
+    volumes:
+      - ./conf/sandbox/config.yaml:/app/app/config/config.yaml
+    ports:
+      - '8000:8000'
+    healthcheck:
+      test: [ "CMD-SHELL", "curl -s http://localhost:8000/health | grep 'ok'" ]
+      interval: 30s
+      timeout: 10s
+      retries: 5
+    restart: always
+    depends_on:
+      - mysql
+      - mongodb
+      - redis
+      - kafka
+      - zookeeper
+      - minio
+
+  frontend:
+    build:
+      context: ./app/client
+      dockerfile: ./deploy/Dockerfile.open
+    image: pygim-frontend:0.3.0
+    container_name: pygim-frontend
+    platform: linux/amd64
+    restart: always
+    ports:
+      - '5003:80'
+    command: |
+      VITE_API_SERVER=http://127.0.0.1:8000
+      VITE_SOCKET_URL=ws://127.0.0.1:8000
+      VITE_APP_ENV=qa
+
+networks:
+  local-im:
+    driver: bridge

@@ -1,0 +1,204 @@
+{
+  "common": {
+    "widgets": {
+      "selectUser": {
+        "empty": "暂无数据",
+        "search": {
+          "label": "搜索用户",
+          "placeholder": "用户名、姓名、邮箱号、手机号"
+        },
+        "selectedUser": "已选用户({{count}})"
+      }
+    },
+    "required": "{{field}}不能为空",
+    "placeholder":"请输入{{field}}"
+  },
+  
+  "pages": {
+    "common": {
+      "language": "语言"
+    },
+    "login": {
+      "title": "欢迎登录",
+      "submit": "登录",
+      "success": "登录成功",
+      "register": "没有账号？立即注册"
+    },
+    "register": {
+      "title": "注册",
+      "submit": "立即注册",
+      "success": "注册成功",
+      "login": "已有账号？去登录"
+    },
+    "team": {
+      "project": {
+        "fallback": {
+          "success": "创建成功"
+        },
+        "createdAt": "创建于",
+        "noDesc": "暂无描述",
+        "create": "创建项目"
+      },
+      "member": {
+        "keyword": "关键字",
+        "role": "角色",
+        "user": "用户",
+        "joinTime": "加入时间",
+        "fallback": {
+          "addSuccess": "添加成员成功",
+          "removeSuccess": "移除成员成功",
+          "setRoleSuccess": "设置角色成功"
+        },
+        "valid": {
+          "user": {
+            "required": "用户不能为空"
+          },
+          "role": {
+            "required": "角色不能为空"
+          }
+        },
+        "add": "添加成员",
+        "name": "成员名称",
+        "remove": "移除",
+        "confirmRemove": "确定移除该成员?",
+        "setRole": "设置角色",
+        "selectUser": "选择用户"
+      },
+      "setting": {
+        "base": "基础信息",
+        "remove": "删除团队"
+      }
+    },
+    "userInfo":{
+      "update":"更新信息"
+    },
+    "changePassword":{
+     "submit":"提交" 
+    }
+  },
+  "layouts": {
+    "backHome": "返回首页",
+    "exit": "退出",
+    "exitSuccess": "退出成功",
+    "project": {
+      "menus": {
+        "project": "项目",
+        "member": "成员",
+        "setting": "设置"
+      }
+    }
+  },
+  "routes": {
+    "home": "首页",
+    "user": {
+      "info": "用户信息",
+      "center": "个人中心",
+      "changePwd": "修改密码"
+    }
+  },
+  "project": {
+    "title": "项目",
+    "fields": {
+      "name": {
+        "label": "项目名称",
+        "valid": {
+          "required": "项目名称不能为空"
+        }
+      },
+      "desc": {
+        "label": "项目描述"
+      }
+    }
+  },
+  "teams": {
+    "my": "我的团队",
+    "create": "创建团队",
+    "emptyTeamTip": "你还没有团队哦，请先创建一个吧",
+    "fallback": {
+      "success": "创建团队成功"
+    },
+    "fields": {
+      "name": {
+        "label": "团队名称",
+        "placeholder": "请输入团队名称",
+        "required": "团队名称不能为空"
+      }
+    }
+  },
+  "users": {
+    "fields": {
+      "account": {
+        "label": "账号",
+        "placeholder": "用户名/手机号/邮箱",
+        "valid": {
+          "required": "账号不能为空"
+        }
+      },
+      "username": {
+        "label": "用户名",
+        "placeholder": "5-30个字符，只能输入英文字母和数字，以字母开头",
+        "valid": {
+          "required": "用户名不能为空",
+          "length": "用户名5-30个字符",
+          "format": "只能输入英文字母和数字，以字母开头"
+        }
+      },
+      "oldPassword": {
+        "label": "旧密码",
+        "placeholder": "请输入旧密码",
+        "valid": {
+          "required": "旧密码不能为空"
+        }
+      },
+      "password": {
+        "label": "密码",
+        "placeholder": "6-30个字符，可输入英文、数字、\"-\", \"_\", \".\", \"@\" 字符，以字母开头",
+        "loginPlaceholder": "请输入密码",
+        "valid": {
+          "required": "密码不能为空",
+          "length": "密码6-30个字符",
+          "format": "只能输入英文字母和数字，以字母开头"
+        }
+      },
+      "newPassword": {
+        "label": "新密码",
+        "placeholder": "请输入新密码",
+        "valid": {
+          "required": "新密码不能为空",
+          "length": "新密码要6-30个字符",
+          "format": "只能输入英文字母和数字，以字母开头"
+        }
+      },
+      "confirmPassword": {
+        "label": "确认密码",
+        "placeholder": "请再次输入密码",
+        "newPlaceholder": "请再次输入新密码",
+        "valid": {
+          "required": "确认密码不能为空",
+          "notEqual": "两次密码不一致"
+        }
+      },
+      "realName": {
+        "label": "真实姓名",
+        "placeholder": "请输入真实姓名"
+      },
+      "phone": {
+        "label": "手机号",
+        "placeholder": "请输入中国手机号码",
+        "valid": {
+          "format": "手机格式号码不正确"
+        }
+      },
+      "email": {
+        "label": "邮箱",
+        "placeholder": "请输入邮箱",
+        "valid": {
+          "format": "邮箱格式不正确"
+        }
+      },
+      "registerTime": {
+        "label": "注册时间"
+      }
+    }
+  }
+}

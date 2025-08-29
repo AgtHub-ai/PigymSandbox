@@ -1,0 +1,21 @@
+.error {
+  // width: 80%;
+  margin-left: auto;
+  margin-right: auto;
+  margin-bottom: 20px;
+  text-align: left;
+  border: 1px solid $error-color;
+  border-radius: 10px;
+  padding: 20px;
+  color: $error-color;
+  pre {
+    white-space: pre-wrap;
+  }
+  .errorTitle {
+    font-weight: bold;
+  }
+  .errorMessage {
+    font-size: 12px;
+    line-height: 14px;
+  }
+}

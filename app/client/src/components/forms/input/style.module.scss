@@ -1,0 +1,28 @@
+.wrap {
+  &.large {
+    padding: 16px;
+    border-radius: 6px;
+    line-height: 1;
+  }
+}
+
+.password {
+  padding: 0;
+  overflow: hidden;
+  :global(.ant-input) {
+    padding: 16px !important;
+    line-height: 1;
+  }
+  :global(.ant-input-suffix) {
+    cursor: pointer;
+    padding: 16px;
+    font-size: 20px;
+    margin-left: 0;
+    :global(.ant-input-password-icon) {
+      display: block;
+      width: 20px;
+      height: 20px;
+      line-height: 1;
+    }
+  }
+}

@@ -1,0 +1,83 @@
+@import 'tailwindcss';
+/* 支持应用编译 */
+
+/* 支持自己的包编译 */
+@source "../..*.{ts,tsx}";
+
+@plugin 'tailwindcss-animate';
+
+@theme {
+  --color-primary: #1677ff;
+  /* 全局主色 */
+  --color-link: #1677ff;
+  /* 链接色 */
+  --color-success: #00b42a;
+  /* 成功色 */
+  --color-warning: #ff7d00;
+  /* 警告色 */
+  --color-error: #f53f3f;
+  /* 错误色 */
+  --color-light: #f1f4f5;
+  --color-dark: #001529;
+
+  --text-xs: 12px;
+  --text-sm: 14px;
+  --text-md: 16px;
+  --text-lg: 20px;
+  --text-xl: 24px;
+  --text-2xl: 36px;
+
+  --color-heading: #1d293b;
+  /* 标题色 */
+  --color-normal: #334155;
+  /* 主文本色 */
+  --color-secondary: #6c778c;
+  /* 次文本色 */
+  --color-text-light: #909aa6;
+}
+
+@utility row-flex {
+  @apply flex flex-row;
+}
+
+@utility col-flex {
+  @apply flex flex-col;
+}
+
+@utility ellipsis-1 {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+@utility ellipsis-2 {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
+
+@utility ellipsis-3 {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+}
+
+@utility ellipsis-4 {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 4;
+}
+
+@utility y-scroll {
+  overflow: hidden auto;
+}
+
+@utility x-scroll {
+  overflow: auto hidden;
+}

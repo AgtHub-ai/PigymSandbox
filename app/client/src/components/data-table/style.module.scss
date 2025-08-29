@@ -1,0 +1,13 @@
+.table {
+  :global(.ant-table-thead .ant-table-cell) {
+    // @apply bg-white text-light text-sm leading-5 font-normal;
+    &::before {
+      display: none;
+    }
+  }
+  :global(.ant-pagination-options .ant-select-selector) {
+    background: rgba(51, 65, 85, 0.04) !important;
+    border: 1px solid transparent !important;
+    color: rgba(51, 65, 85, 0.88) !important;
+  }
+}
